@@ -1,0 +1,5 @@
+{
+  "/landing-page/jcat": [
+    "./static/chunks/pages/landing-page/jcat.js"
+  ]
+}

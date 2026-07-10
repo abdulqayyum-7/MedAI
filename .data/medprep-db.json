@@ -1,0 +1,308 @@
+{
+  "conversations": [
+    {
+      "id": "conv_1778244436393_mq2fprxy0",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:16.393Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244436880_ihib2xoj9",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:16.880Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244436897_kz03yb0y3",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:16.897Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244437784_csen1s0eq",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:17.784Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244437801_rvqp06foa",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:17.801Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244438784_h5wl6u3ji",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:18.784Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244438799_rmwdrmcod",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:18.799Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244439801_5nzxworzs",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:19.801Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244439821_hc8adfxor",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:19.821Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244440537_j4fj9l4qu",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:20.537Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244440553_igm5scj02",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:20.553Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244441054_gr1cd7t9r",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:21.054Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244441144_iqmk0btvq",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:21.144Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244441587_lsf6oypii",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:21.587Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244441600_s4xllo1s9",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:21.600Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244442105_zh4lclpsk",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:22.105Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244442118_yiax26yxe",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:22.118Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244442615_tvficzg44",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:22.615Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244442636_ctfjzf21b",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:22.636Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244443140_zzsbkqway",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:23.140Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244443167_7i5y1qgbi",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:23.167Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244443659_kerdubyxh",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:23.659Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244443683_0xykd8k4w",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:23.683Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244444044_ldia81xbo",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:24.044Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244444076_h120whxro",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:24.076Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244444107_tvfjfi9n2",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:24.107Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244449936_0lm6j1r0l",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:29.936Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": [
+        {
+          "id": "msg_1778244449946_85ux4hqp4",
+          "role": "DOCTOR",
+          "content": "\"Hello John, thank you for coming in. You've mentioned experiencing chest pain, shortness of breath, sweating, and nausea. Could you please tell me when these symptoms first started, and how long they have been going on?\"",
+          "isIntervention": false,
+          "createdAt": "2026-05-08T12:47:29.946Z"
+        }
+      ]
+    },
+    {
+      "id": "conv_1778244450066_fc6tte4ig",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:30.066Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778244451043_b1514owa6",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:47:31.043Z",
+      "interventionCount": 0,
+      "userId": "anonymous",
+      "caseId": "1",
+      "messages": []
+    },
+    {
+      "id": "conv_1778243082347_y9zsnique",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T12:24:42.347Z",
+      "interventionCount": 0,
+      "userId": "cmo672rwf000iueh96plxmk2i",
+      "caseId": "yb6xefrzg",
+      "messages": [
+        {
+          "id": "msg_1778243089468_ccbsn9r81",
+          "role": "STUDENT",
+          "content": "hi",
+          "isIntervention": false,
+          "createdAt": "2026-05-08T12:24:49.468Z"
+        },
+        {
+          "id": "msg_1778243098848_wy6zf97o9",
+          "role": "DOCTOR",
+          "content": "⚠️ Unable to connect to AI service. Please check your internet connection and API key configuration.",
+          "isIntervention": false,
+          "createdAt": "2026-05-08T12:24:58.848Z"
+        }
+      ]
+    },
+    {
+      "id": "conv_1778247843601_oujalmigc",
+      "status": "ACTIVE",
+      "startedAt": "2026-05-08T13:44:03.602Z",
+      "interventionCount": 0,
+      "userId": "cmo672rwf000iueh96plxmk2i",
+      "caseId": "yb6xefrzg",
+      "messages": []
+    }
+  ],
+  "diagnosisSubmissions": [],
+  "soapNotes": []
+}

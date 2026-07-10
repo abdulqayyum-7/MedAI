@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Admin/Documents/flow/frontent-next/pages/landing-page/jcat.tsx"],"sourcesContent":["import { LandingPage2Program } from \"../../src/app/components/LandingPage2/LandingPage2\";\n\nexport default function LandingPageJcatRoute() {\n  return <LandingPage2Program track=\"jcat\" />;\n}\n"],"names":[],"mappings":";;;;;AAAA;;;AAEe,SAAS;IACtB,qBAAO,8KAAC,gMAAmB;QAAC,OAAM;;;;;;AACpC;KAFwB","debugId":null}}]
+}

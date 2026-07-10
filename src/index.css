@@ -1,0 +1,361 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&display=swap");
+@import "./styles/theme.css";
+@import "./styles/demo.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-playfair: "Playfair Display", serif;
+}
+
+/* RTL Support */
+.rtl {
+  direction: rtl;
+  text-align: right;
+}
+
+.ltr {
+  direction: ltr;
+  text-align: left;
+}
+
+/* RTL-specific adjustments */
+.rtl .flex {
+  flex-direction: row-reverse;
+}
+
+.rtl .space-x-3 > * + * {
+  margin-left: 0;
+  margin-right: 0.75rem;
+}
+
+.rtl .space-x-2 > * + * {
+  margin-left: 0;
+  margin-right: 0.5rem;
+}
+
+.rtl .space-x-4 > * + * {
+  margin-left: 0;
+  margin-right: 1rem;
+}
+
+.rtl .space-x-6 > * + * {
+  margin-left: 0;
+  margin-right: 1.5rem;
+}
+
+.rtl input {
+  text-align: right;
+}
+
+.rtl textarea {
+  text-align: right;
+}
+
+/* RTL margin and padding utilities */
+.rtl .ml-auto {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+.rtl .mr-auto {
+  margin-right: 0;
+  margin-left: auto;
+}
+
+.rtl .pl-4 {
+  padding-left: 0;
+  padding-right: 1rem;
+}
+
+.rtl .pr-4 {
+  padding-right: 0;
+  padding-left: 1rem;
+}
+
+/* RTL border utilities */
+.rtl .border-l {
+  border-left: none;
+  border-right: 1px solid;
+}
+
+.rtl .border-r {
+  border-right: none;
+  border-left: 1px solid;
+}
+
+/* RTL positioning */
+.rtl .left-0 {
+  left: auto;
+  right: 0;
+}
+
+.rtl .right-0 {
+  right: auto;
+  left: 0;
+}
+
+/* RTL Icon Transformations for Lucide React Icons */
+.rtl [data-lucide="chevron-right"] {
+  transform: scaleX(-1);
+}
+
+.rtl [data-lucide="chevron-left"] {
+  transform: scaleX(1);
+}
+
+.rtl [data-lucide="chevron-down"] {
+  transform: scaleY(-1);
+}
+
+.rtl [data-lucide="chevron-up"] {
+  transform: scaleY(-1);
+}
+
+.rtl [data-lucide="arrow-left"] {
+  transform: scaleX(-1);
+}
+
+.rtl [data-lucide="arrow-right"] {
+  transform: scaleX(-1);
+}
+
+.rtl [data-lucide="arrow-up-down"] {
+  transform: scaleX(-1);
+}
+
+/* RTL Menu Caret Rotations */
+.rtl [data-lucide="chevron-right"].rotate-90 {
+  transform: scaleX(-1) rotate(90deg);
+}
+
+.rtl [data-lucide="chevron-left"].-rotate-90 {
+  transform: scaleX(1) rotate(-90deg);
+}
+
+/* Semantic surfaces for MedPrep and other large surfaces (incremental adoption). */
+.medprep-app-shell {
+  background-color: var(--app-bg);
+  color: var(--app-text);
+}
+
+.dark .medprep-app-shell {
+  background-color: transparent;
+  background-image: linear-gradient(
+    to bottom,
+    rgb(3 7 18),
+    rgb(17 24 39),
+    rgb(3 7 18)
+  );
+}
+
+.medprep-app-shell-header {
+  background-color: var(--app-surface);
+  color: var(--app-text);
+  border-color: var(--app-border);
+}
+
+.dark .medprep-app-shell-header {
+  background-color: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Global dark-mode synchronization across legacy utility-heavy pages.
+   This normalizes neutral light classes to semantic dark surfaces while
+   preserving accent classes (blue/red/green/orange, etc.) for meaning. */
+.dark body {
+  background-color: var(--app-bg);
+  color: var(--app-text);
+}
+
+/* NOTE: these legacy overrides are intentionally NOT marked !important so that
+   explicit Tailwind `dark:` variants (e.g. dark:bg-white/5) on individual
+   elements take precedence over the fallback dark surface. */
+.dark .bg-white,
+.dark .bg-gray-50,
+.dark .bg-gray-100 {
+  background-color: var(--app-surface);
+}
+
+.dark .bg-gray-200 {
+  background-color: var(--app-elevated);
+}
+
+.dark .text-black,
+.dark .text-gray-900,
+.dark .text-gray-800,
+.dark .text-gray-700 {
+  color: var(--app-text);
+}
+
+.dark .text-gray-600,
+.dark .text-gray-500,
+.dark .text-gray-400 {
+  color: var(--app-muted);
+}
+
+.dark .border-gray-50,
+.dark .border-gray-100,
+.dark .border-gray-200,
+.dark .border-gray-300,
+.dark .border-gray-400 {
+  border-color: var(--app-border);
+}
+
+.dark .shadow-sm,
+.dark .shadow,
+.dark .shadow-md,
+.dark .shadow-lg,
+.dark .shadow-xl {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.45), 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+/* Tables and list surfaces */
+.dark table,
+.dark thead,
+.dark tbody,
+.dark tr,
+.dark td,
+.dark th {
+  border-color: var(--app-border);
+}
+
+.dark th,
+.dark thead tr {
+  background-color: var(--app-elevated);
+  color: var(--app-text);
+}
+
+.dark tr,
+.dark td {
+  background-color: var(--app-surface);
+  color: var(--app-text);
+}
+
+/* Inputs/selects/textarea for forms-heavy pages */
+.dark input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+.dark select,
+.dark textarea {
+  background-color: var(--app-elevated);
+  color: var(--app-text);
+  border-color: var(--app-border);
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: var(--app-muted);
+}
+
+/* Common UI shells */
+.dark .card,
+.dark [role="dialog"],
+.dark .modal,
+.dark [data-radix-popper-content-wrapper] > div {
+  background-color: var(--app-surface);
+  color: var(--app-text);
+  border-color: var(--app-border);
+}
+
+/* shadcn token defaults are hardcoded white/light in tailwind.config.js; flip them in dark mode.
+   No !important so explicit `dark:` utilities on individual elements still win. */
+.dark .bg-card {
+  background-color: var(--app-surface);
+}
+.dark .text-card-foreground {
+  color: var(--app-text);
+}
+.dark .bg-background {
+  background-color: var(--app-bg);
+}
+.dark .text-foreground {
+  color: var(--app-text);
+}
+.dark .bg-muted {
+  background-color: var(--app-elevated);
+}
+.dark .text-muted-foreground {
+  color: var(--app-muted);
+}
+.dark .bg-secondary {
+  background-color: var(--app-elevated);
+}
+.dark .text-secondary-foreground {
+  color: var(--app-text);
+}
+.dark .bg-accent {
+  background-color: var(--app-elevated);
+}
+.dark .text-accent-foreground {
+  color: var(--app-text);
+}
+.dark .border-border {
+  border-color: var(--app-border);
+}
+.dark [data-slot="card"] {
+  background-color: var(--app-surface);
+  color: var(--app-text);
+  border-color: var(--app-border);
+}
+
+/* User menu & dropdowns: keep hover rows dark (avoid light slate-100 flash) */
+.dark [data-slot="dropdown-menu-item"][data-highlighted]:not([data-variant="destructive"]) {
+  background-color: rgb(30 41 59) !important;
+  color: rgb(241 245 249) !important;
+}
+.dark [data-slot="dropdown-menu-item"][data-highlighted][data-variant="destructive"] {
+  background-color: rgb(69 10 10 / 0.55) !important;
+  color: rgb(252 165 165) !important;
+}
+
+/* Keep neutral badges dark-aware while preserving semantic accent badges */
+.dark .bg-slate-50,
+.dark .bg-slate-100,
+.dark .bg-zinc-50,
+.dark .bg-zinc-100 {
+  background-color: var(--app-elevated);
+  color: var(--app-text);
+}
+
+/* Convert pastel semantic backgrounds to subtle accent tint in dark mode */
+.dark .bg-blue-50,
+.dark .bg-blue-100,
+.dark .bg-green-50,
+.dark .bg-green-100,
+.dark .bg-purple-50,
+.dark .bg-purple-100,
+.dark .bg-red-50,
+.dark .bg-red-100,
+.dark .bg-orange-50,
+.dark .bg-orange-100,
+.dark .bg-yellow-50,
+.dark .bg-yellow-100,
+.dark .bg-indigo-50,
+.dark .bg-indigo-100,
+.dark .bg-pink-50,
+.dark .bg-pink-100 {
+  background-color: rgba(var(--color-primary-500-rgb, 16, 185, 129), 0.1);
+  border-color: rgba(var(--color-primary-500-rgb, 16, 185, 129), 0.25);
+}
+
+.dark .text-blue-900,
+.dark .text-blue-800,
+.dark .text-green-900,
+.dark .text-green-800,
+.dark .text-purple-900,
+.dark .text-purple-800,
+.dark .text-red-900,
+.dark .text-red-800,
+.dark .text-orange-900,
+.dark .text-orange-800,
+.dark .text-yellow-900,
+.dark .text-yellow-800,
+.dark .text-indigo-900,
+.dark .text-indigo-800,
+.dark .text-pink-900,
+.dark .text-pink-800 {
+  color: var(--app-text);
+}

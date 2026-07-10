@@ -1,0 +1,5 @@
+{
+  "/landing-page": [
+    "./static/chunks/pages/landing-page.js"
+  ]
+}

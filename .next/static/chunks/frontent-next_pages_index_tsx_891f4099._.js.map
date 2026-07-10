@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Admin/Documents/flow/frontent-next/pages/index.tsx"],"sourcesContent":["import { LandingPage2 } from \"../src/app/components/LandingPage2/LandingPage2\";\n\n/** Public home — Landing Page 2 (MedPrepAI exam-prep design). */\nexport default function Home() {\n  return <LandingPage2 />;\n}\n"],"names":[],"mappings":";;;;;AAAA;;;AAGe,SAAS;IACtB,qBAAO,8KAAC,yLAAY;;;;;AACtB;KAFwB","debugId":null}}]
+}

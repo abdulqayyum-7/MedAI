@@ -1,0 +1,9 @@
+{
+  "/": "pages/index.js",
+  "/[...slug]": "pages/[...slug].js",
+  "/_app": "pages/_app.js",
+  "/_document": "pages/_document.js",
+  "/landing-page": "pages/landing-page.js",
+  "/landing-page/fcps": "pages/landing-page/fcps.js",
+  "/landing-page/jcat": "pages/landing-page/jcat.js"
+}

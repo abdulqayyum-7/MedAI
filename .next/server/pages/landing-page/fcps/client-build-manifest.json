@@ -1,0 +1,5 @@
+{
+  "/landing-page/fcps": [
+    "./static/chunks/pages/landing-page/fcps.js"
+  ]
+}

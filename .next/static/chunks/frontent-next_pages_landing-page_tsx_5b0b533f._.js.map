@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Admin/Documents/flow/frontent-next/pages/landing-page.tsx"],"sourcesContent":["import { LandingPage2 } from \"../src/app/components/LandingPage2/LandingPage2\";\n\n/** Alias for home — used after logout and pricing deep links. */\nexport default function LandingPageRoute() {\n  return <LandingPage2 />;\n}\n"],"names":[],"mappings":";;;;;AAAA;;;AAGe,SAAS;IACtB,qBAAO,8KAAC,yLAAY;;;;;AACtB;KAFwB","debugId":null}}]
+}
